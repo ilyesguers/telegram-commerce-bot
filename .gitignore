@@ -1,3 +1,10 @@
-.venv/
 __pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+*.log
 *.json
+.DS_Store
